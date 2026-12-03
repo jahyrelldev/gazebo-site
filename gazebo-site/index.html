@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Gazebo by Le Cafe | Restaurant in Malaybalay City, Bukidnon</title>
+  <meta name="description" content="The Gazebo by Le Cafe is a welcoming restaurant in Malaybalay City, Bukidnon, where families and friends come together to enjoy good food and memorable moments.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="home">
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo.png" alt="The Gazebo by Le Cafe logo">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu" class="nav-menu-button">Our Menu</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">MALAYBALAY CITY &middot; BUKIDNON</p>
+      <h1>THE GAZEBO<br>BY LE CAFE</h1>
+      <p class="hero-tagline">&ldquo;Where Good Food Meets Beautiful Moments.&rdquo;</p>
+      <p class="hero-text">
+        Discover a welcoming dining experience in the heart of Malaybalay City,
+        where families and friends come together to enjoy good food and memorable moments.
+      </p>
+      <div class="hero-buttons">
+        <a href="#menu" class="button button-solid">EXPLORE OUR MENU</a>
+        <a href="#about" class="button button-outline">DISCOVER THE GAZEBO</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <div class="image-placeholder placeholder-tall">
+          <span class="placeholder-label">Restaurant Photo<br>(To be added)</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <p class="section-kicker">ABOUT US</p>
+        <h2 class="section-heading">A PLACE TO GATHER AND CONNECT</h2>
+        <p>
+          The Gazebo by Le Cafe is an established restaurant in Malaybalay City, Bukidnon,
+          proudly serving its community for four years. It is affiliated with Le Cafe,
+          and warmly welcomes everyone who walks through its doors.
+        </p>
+        <p>
+          Surrounded by greenery and open air, The Gazebo has become a favorite spot for
+          families &mdash; its most frequent visitors &mdash; as well as friends and travelers
+          looking for a relaxed place to share a meal.
+        </p>
+        <p>
+          Whether it is a quiet lunch or a lively celebration, the restaurant offers a
+          setting where good food and good company naturally come together.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section section section-alt" id="menu">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-kicker">OUR MENU</p>
+        <h2 class="section-heading">EXPLORE OUR MENU</h2>
+        <p class="section-subtext">
+          Discover selections prepared for sharing, dining, and enjoying every moment.
+        </p>
+      </div>
+
+      <div class="menu-tabs">
+
+        <input type="radio" name="menu-tab" id="tab-starters" class="menu-tab-input" checked>
+        <input type="radio" name="menu-tab" id="tab-soups" class="menu-tab-input">
+        <input type="radio" name="menu-tab" id="tab-seafood" class="menu-tab-input">
+        <input type="radio" name="menu-tab" id="tab-meats" class="menu-tab-input">
+        <input type="radio" name="menu-tab" id="tab-chicken" class="menu-tab-input">
+        <input type="radio" name="menu-tab" id="tab-desserts" class="menu-tab-input">
+        <input type="radio" name="menu-tab" id="tab-drinks" class="menu-tab-input">
+
+        <div class="menu-tab-scroller">
+          <div class="menu-tab-nav" role="tablist" aria-label="Menu categories">
+            <label for="tab-starters" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#129367;</span>Starters &amp; Salads</label>
+            <label for="tab-soups" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#127858;</span>Soups &amp; Pastas</label>
+            <label for="tab-seafood" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#128031;</span>Seafood</label>
+            <label for="tab-meats" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#129385;</span>Pork &amp; Beef</label>
+            <label for="tab-chicken" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#127831;</span>Chicken &amp; Sandwiches</label>
+            <label for="tab-desserts" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#127856;</span>Desserts &amp; Cakes</label>
+            <label for="tab-drinks" class="menu-tab-label"><span class="menu-tab-icon" aria-hidden="true">&#129346;</span>Drinks &amp; Shakes</label>
+          </div>
+        </div>
+
+        <div class="menu-panels">
+
+          <!-- STARTERS & SALADS -->
+          <div class="menu-panel" id="panel-starters">
+            <p class="menu-group-note">Light bites, small-plate mains, and fresh greens to start the meal right.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Appetizers</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Calamares</span><span class="menu-item-price">&#8369;395</span></li>
+                  <li><span class="menu-item-name">Cheese Quesadilla</span><span class="menu-item-price">&#8369;340</span></li>
+                  <li><span class="menu-item-name">Beef Quesadilla</span><span class="menu-item-price">&#8369;375</span></li>
+                  <li><span class="menu-item-name">Chicken in Pesto Quesadilla</span><span class="menu-item-price">&#8369;320</span></li>
+                  <li><span class="menu-item-name">Nori Cheese Stick Wrap</span><span class="menu-item-price">&#8369;95</span></li>
+                  <li><span class="menu-item-name">Vietnamese Roll <em>(Pork / Chicken)</em></span><span class="menu-item-price">&#8369;150</span></li>
+                  <li><span class="menu-item-name">Nacho Chips <em>&mdash; The Gazebo Nachos</em></span><span class="menu-item-price">&#8369;125</span></li>
+                  <li><span class="menu-item-name">Potato French Fries <em>(Plain / Cheese)</em></span><span class="menu-item-price">&#8369;50</span></li>
+                  <li><span class="menu-item-name">Mini Siopao</span><span class="menu-item-price">&#8369;100</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Mains : Solos</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Baby Back Ribs</span><span class="menu-item-price">&#8369;230</span></li>
+                  <li><span class="menu-item-name">Humba</span><span class="menu-item-price">&#8369;198</span></li>
+                  <li><span class="menu-item-name">Binagoongang Baboy</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Chicken <em>(Nuggets / Popcorn)</em></span><span class="menu-item-price">&#8369;180</span></li>
+                  <li><span class="menu-item-name">Sweet n&rsquo; Sour Pork Tenderloin <em>(while supplies last)</em></span><span class="menu-item-price">&#8369;220</span></li>
+                  <li><span class="menu-item-name">Porksteak with Pineapple Sauce</span><span class="menu-item-price">&#8369;260</span></li>
+                  <li><span class="menu-item-name">Porkchop with Pineapple Sauce</span><span class="menu-item-price">&#8369;210</span></li>
+                </ul>
+
+                <h3 class="menu-group-title menu-group-title-spaced">Gazebo Greens : Salads</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Gazebo Green Salad</span><span class="menu-item-price">&#8369;249</span></li>
+                  <li><span class="menu-item-name">Greenhouse Salad</span><span class="menu-item-price">&#8369;249</span></li>
+                  <li><span class="menu-item-name">Caesar Salad</span><span class="menu-item-price">&#8369;280</span></li>
+                  <li><span class="menu-item-name">Vinaigrette Salad</span><span class="menu-item-price">&#8369;249</span></li>
+                  <li><span class="menu-item-name">Additional Dressing <em>(Vinaigrette / Thousand Island / Caesar / Greenhouse)</em></span><span class="menu-item-price">&#8369;75</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- SOUPS & PASTAS -->
+          <div class="menu-panel" id="panel-soups">
+            <p class="menu-group-note">Warm, comforting bowls &mdash; hearty local soups and home-style pasta.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Soups</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Bulalo</span><span class="menu-item-price">&#8369;695</span></li>
+                  <li><span class="menu-item-name">Tinolang Manok : Bisaya</span><span class="menu-item-price">&#8369;695</span></li>
+                  <li><span class="menu-item-name">Japanese Pork Ramen</span><span class="menu-item-price">&#8369;215</span></li>
+                  <li><span class="menu-item-name">Japanese Seafood Ramen</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Seafood Chowder</span><span class="menu-item-price">&#8369;360</span></li>
+                  <li><span class="menu-item-name">Sinigang <em>(Tinola / Malasugue)</em></span><span class="menu-item-price">&#8369;380</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Pastas</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Pork Lasagna</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Beef Lasagna</span><span class="menu-item-price">&#8369;210</span></li>
+                  <li><span class="menu-item-name">Beef Spaghetti</span><span class="menu-item-price">&#8369;150</span></li>
+                  <li><span class="menu-item-name">Chicken Carbonara</span><span class="menu-item-price">&#8369;195</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEAFOOD -->
+          <div class="menu-panel" id="panel-seafood">
+            <p class="menu-group-note">Good for sharing &mdash; 3 to 4 pax. Rice not included.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Grilled Tuna Belly</span><span class="menu-item-price">&#8369;400</span></li>
+                  <li><span class="menu-item-name">Bangus <em>(Sisig / Belly / Relyenong)</em></span><span class="menu-item-price">&#8369;195&ndash;335</span></li>
+                  <li><span class="menu-item-name">Tuna Sisig</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Shrimp Tempura</span><span class="menu-item-price">&#8369;380</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Grilled Salmon w/ Oriental Sauce</span><span class="menu-item-price">&#8369;595</span></li>
+                  <li><span class="menu-item-name">Grilled Salmon w/ White Pepper Sauce</span><span class="menu-item-price">&#8369;595</span></li>
+                  <li><span class="menu-item-name">Grilled Tangigue Steak</span><span class="menu-item-price">&#8369;320</span></li>
+                  <li><span class="menu-item-name">Chinese Style Steamed Pompano</span><span class="menu-item-price">&#8369;450</span></li>
+                  <li><span class="menu-item-name">Sizzling Squid</span><span class="menu-item-price">&#8369;380</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PORK & BEEF -->
+          <div class="menu-panel" id="panel-meats">
+            <p class="menu-group-note">Filipino favorites and sizzling plates, best shared with rice.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Pork</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Pork Aloha</span><span class="menu-item-price">&#8369;395</span></li>
+                  <li><span class="menu-item-name">Grilled Pork Belly</span><span class="menu-item-price">&#8369;380</span></li>
+                  <li><span class="menu-item-name">Humba : Traditional</span><span class="menu-item-price">&#8369;400</span></li>
+                  <li><span class="menu-item-name">Binagoongang Baboy</span><span class="menu-item-price">&#8369;395</span></li>
+                  <li><span class="menu-item-name">Crispy Pata</span><span class="menu-item-price">&#8369;650</span></li>
+                  <li><span class="menu-item-name">Baby Back Ribs</span><span class="menu-item-price">&#8369;795</span></li>
+                  <li><span class="menu-item-name">Sweet n&rsquo; Sour Pork Tenderloin <em>(while supplies last)</em></span><span class="menu-item-price">&#8369;415</span></li>
+                  <li><span class="menu-item-name">Chicharong Bulaklak <em>(while supplies last)</em></span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Traditional Dinuguan</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Crispy Dinuguan</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Pork Sisig</span><span class="menu-item-price">&#8369;210</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Beef</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Salisbury Steak</span><span class="menu-item-price">&#8369;249</span></li>
+                  <li><span class="menu-item-name">Sizzling Beef Salpicao</span><span class="menu-item-price">&#8369;450</span></li>
+                  <li><span class="menu-item-name">Sizzling Roast Beef</span><span class="menu-item-price">&#8369;460</span></li>
+                  <li><span class="menu-item-name">Bulalo Steak</span><span class="menu-item-price">&#8369;795</span></li>
+                  <li><span class="menu-item-name">Beef Osoboko</span><span class="menu-item-price">&#8369;795</span></li>
+                  <li><span class="menu-item-name">Beef Skewers</span><span class="menu-item-price">&#8369;450</span></li>
+                </ul>
+
+                <h3 class="menu-group-title menu-group-title-spaced">Extras</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Rice Platter</span><span class="menu-item-price">&#8369;100</span></li>
+                  <li><span class="menu-item-name">Cup of Rice</span><span class="menu-item-price">&#8369;20</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- CHICKEN & SANDWICHES -->
+          <div class="menu-panel" id="panel-chicken">
+            <p class="menu-group-note">Crowd-pleasing chicken, hearty sandwiches, and classic burgers.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Mood : Chicken <span class="menu-badge">New</span></h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Fried Chicken <em>(Basket / Halves)</em></span><span class="menu-item-price">&#8369;275&ndash;550</span></li>
+                  <li><span class="menu-item-name">Chicken Nuggets</span><span class="menu-item-price">&#8369;350</span></li>
+                  <li><span class="menu-item-name">Chicken Fillet Ala King</span><span class="menu-item-price">&#8369;350</span></li>
+                  <li><span class="menu-item-name">Chicken Popcorn</span><span class="menu-item-price">&#8369;350</span></li>
+                  <li><span class="menu-item-name">Honey Glazed Chicken</span><span class="menu-item-price">&#8369;370</span></li>
+                  <li><span class="menu-item-name">Chicken Parmesan</span><span class="menu-item-price">&#8369;380</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Gazebo : Sandwiches / Burgers</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Clubhouse Sandwich</span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Ham and Egg Sandwich</span><span class="menu-item-price">&#8369;145</span></li>
+                  <li><span class="menu-item-name">Angus Double Cheese Burger</span><span class="menu-item-price">&#8369;295</span></li>
+                  <li><span class="menu-item-name">Double Cheeseburger</span><span class="menu-item-price">&#8369;175</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESSERTS & CAKES -->
+          <div class="menu-panel" id="panel-desserts">
+            <p class="menu-group-note">Sweet endings &mdash; chilled treats, baked goods, and slices to share.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Desserts</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Halo Halo <em>(Solo / Sharing)</em></span><span class="menu-item-price">&#8369;98/195</span></li>
+                  <li><span class="menu-item-name">Mango Sticky Rice</span><span class="menu-item-price">&#8369;105</span></li>
+                  <li><span class="menu-item-name">Sundae <em>(Chocolate / Strawberry)</em></span><span class="menu-item-price">&#8369;92</span></li>
+                  <li><span class="menu-item-name">Banana Split</span><span class="menu-item-price">&#8369;280</span></li>
+                  <li><span class="menu-item-name">Sizzling Hot Fudge Brownie</span><span class="menu-item-price">&#8369;170</span></li>
+                  <li><span class="menu-item-name">Crepe Ala Mode <em>(Mango / Banana / Blueberry)</em></span><span class="menu-item-price">&#8369;195</span></li>
+                  <li><span class="menu-item-name">Cr&egrave;me Br&ucirc;l&eacute;e</span><span class="menu-item-price">&#8369;130</span></li>
+                  <li><span class="menu-item-name">Corn <em>(Maja Blanca / Mais Con Yelo)</em></span><span class="menu-item-price">&#8369;95/98</span></li>
+                  <li><span class="menu-item-name">Decadent Chocolate Brownie Ice Cream</span><span class="menu-item-price">&#8369;185</span></li>
+                  <li><span class="menu-item-name">Bread Apple Pudding Ala Mode</span><span class="menu-item-price">&#8369;150</span></li>
+                  <li><span class="menu-item-name">Chocolate Dome Champorado</span><span class="menu-item-price">&#8369;250</span></li>
+                  <li><span class="menu-item-name">French Toast <em>(Blueberry / Biscoff / Banana / Mango / Plain)</em></span><span class="menu-item-price">&#8369;250</span></li>
+                  <li><span class="menu-item-name">Parfait <em>(Kitkat Choco / Cookies n&rsquo; Cream)</em></span><span class="menu-item-price">&#8369;220/260</span></li>
+                  <li><span class="menu-item-name">Parfait <em>(Strawberry / Chocolate)</em></span><span class="menu-item-price">&#8369;195</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Signature Cakes</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Blueberry Cheesecake</span><span class="menu-item-price">&#8369;150</span></li>
+                  <li><span class="menu-item-name">Carrot Cake</span><span class="menu-item-price">&#8369;140</span></li>
+                  <li><span class="menu-item-name">Death By Chocolate Cake</span><span class="menu-item-price">&#8369;225</span></li>
+                  <li><span class="menu-item-name">Boss Chocolate Cake</span><span class="menu-item-price">&#8369;140</span></li>
+                  <li><span class="menu-item-name">Hot Fudge Brownies</span><span class="menu-item-price">&#8369;100</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- DRINKS & SHAKES -->
+          <div class="menu-panel" id="panel-drinks">
+            <p class="menu-group-note">Shakes, fresh juices, and a full bar &mdash; something for every table.</p>
+            <div class="menu-columns">
+              <div class="menu-group">
+                <h3 class="menu-group-title">Shakes &amp; Overload</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Buko</span><span class="menu-item-price">&#8369;105</span></li>
+                  <li><span class="menu-item-name">Vanilla</span><span class="menu-item-price">&#8369;110</span></li>
+                  <li><span class="menu-item-name">Mango / Watermelon</span><span class="menu-item-price">&#8369;130/135</span></li>
+                  <li><span class="menu-item-name">Strawberry / Ube / Cookies &amp; Cream</span><span class="menu-item-price">&#8369;125&ndash;135</span></li>
+                  <li><span class="menu-item-name">Avocado / Guyabano</span><span class="menu-item-price">&#8369;110/135</span></li>
+                  <li><span class="menu-item-name">Overload <em>(Choco / Strawberry / Vanilla / Cookies &amp; Cream)</em></span><span class="menu-item-price">&#8369;250</span></li>
+                </ul>
+
+                <h3 class="menu-group-title menu-group-title-spaced">Glasses or Pitchers</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Cucumber Lemonade</span><span class="menu-item-price">&#8369;85/160</span></li>
+                  <li><span class="menu-item-name">Four Seasons</span><span class="menu-item-price">&#8369;85/150</span></li>
+                  <li><span class="menu-item-name">Mango / Calamansi / Pineapple / Dalandan</span><span class="menu-item-price">&#8369;85/160</span></li>
+                  <li><span class="menu-item-name">House Blended Iced Tea</span><span class="menu-item-price">&#8369;85/160</span></li>
+                  <li><span class="menu-item-name">Honey Citrus Tea</span><span class="menu-item-price">&#8369;85/160</span></li>
+                </ul>
+
+                <h3 class="menu-group-title menu-group-title-spaced">Fresh Juices</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Calamansi / Cucumber Lemonade / Dalandan / Watermelon</span><span class="menu-item-price">&#8369;85/195</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group">
+                <h3 class="menu-group-title">Canned &amp; Bottled</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Heineken <em>(OG / Silver)</em></span><span class="menu-item-price">&#8369;75</span></li>
+                  <li><span class="menu-item-name">San Miguel <em>(Pale Pilsen / Light / Apple / Lemon / Cerveza Negra)</em></span><span class="menu-item-price">&#8369;65&ndash;95</span></li>
+                  <li><span class="menu-item-name">Budweiser</span><span class="menu-item-price">&#8369;75</span></li>
+                  <li><span class="menu-item-name">Tiger</span><span class="menu-item-price">&#8369;68</span></li>
+                  <li><span class="menu-item-name">Hoegaarden</span><span class="menu-item-price">&#8369;194</span></li>
+                  <li><span class="menu-item-name">Royal Dutch</span><span class="menu-item-price">&#8369;158</span></li>
+                  <li><span class="menu-item-name">San Miguel Chocolate Lager</span><span class="menu-item-price">&#8369;65</span></li>
+                  <li><span class="menu-item-name">Jack Daniel&rsquo;s <em>(Tennessee Whiskey)</em></span><span class="menu-item-price">&#8369;106</span></li>
+                  <li><span class="menu-item-name">Tanduay Ice <em>(Light / Original / Blue / Red)</em></span><span class="menu-item-price">&#8369;65</span></li>
+                  <li><span class="menu-item-name">Starbucks Frappuccino <em>(Vanilla / Dulce / Mocha)</em></span><span class="menu-item-price">&#8369;168</span></li>
+                  <li><span class="menu-item-name">Soda in Can <em>(Regular / Light / Zero / Sprite / Royal)</em></span><span class="menu-item-price">&#8369;65</span></li>
+                  <li><span class="menu-item-name">Del Monte Juice <em>(Orange / Mango / Four Seasons / Pineapple)</em></span><span class="menu-item-price">&#8369;65</span></li>
+                  <li><span class="menu-item-name">Sola <em>(Apple / Raspberry / Peach / Green Tea)</em></span><span class="menu-item-price">&#8369;95</span></li>
+                  <li><span class="menu-item-name">Water <em>(350 ml)</em></span><span class="menu-item-price">&#8369;20</span></li>
+                </ul>
+
+                <h3 class="menu-group-title menu-group-title-spaced">Hot</h3>
+                <ul class="menu-items">
+                  <li><span class="menu-item-name">Silkwate</span><span class="menu-item-price">&#8369;98</span></li>
+                  <li><span class="menu-item-name">Brewed Coffee</span><span class="menu-item-price">&#8369;85</span></li>
+                  <li><span class="menu-item-name">Tea in Teabags</span><span class="menu-item-price">&#8369;85</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="section-cta">
+        <a href="https://www.facebook.com/profile.php?id=100086115977171" target="_blank" rel="noopener" class="button button-outline">MESSAGE US TO ORDER OR INQUIRE</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="events-section section" id="events">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-kicker">EVENTS &amp; CELEBRATIONS</p>
+        <h2 class="section-heading">MAKE EVERY MOMENT MEMORABLE</h2>
+        <p class="section-subtext">
+          Celebrate meaningful occasions and create lasting memories at The Gazebo by Le Cafe.
+        </p>
+      </div>
+
+      <div class="events-grid">
+        <article class="event-card">
+          <div class="image-placeholder">
+            <span class="placeholder-label">Venue Photo (To be added)</span>
+          </div>
+          <h3>Family Gatherings</h3>
+          <p>A relaxed, open-air setting where families can enjoy long meals and easy conversation together.</p>
+        </article>
+
+        <article class="event-card">
+          <div class="image-placeholder">
+            <span class="placeholder-label">Venue Photo (To be added)</span>
+          </div>
+          <h3>Special Celebrations</h3>
+          <p>Birthdays, anniversaries, and milestones celebrated in a warm, garden-like atmosphere.</p>
+        </article>
+
+        <article class="event-card">
+          <div class="image-placeholder">
+            <span class="placeholder-label">Venue Photo (To be added)</span>
+          </div>
+          <h3>Memorable Events</h3>
+          <p>From simple get-togethers to larger occasions, The Gazebo provides a welcoming backdrop for every event.</p>
+        </article>
+      </div>
+
+      <div class="section-cta">
+        <a href="#contact" class="button button-solid">DISCOVER THE GAZEBO</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-kicker">GALLERY</p>
+        <h2 class="section-heading">A GLIMPSE OF THE GAZEBO</h2>
+        <p class="section-subtext">
+          Photographs of the restaurant and its atmosphere will be placed here.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="image-placeholder gallery-featured">
+          <span class="placeholder-label">Featured Restaurant Photo (To be added)</span>
+        </div>
+        <div class="image-placeholder">
+          <span class="placeholder-label">Photo (To be added)</span>
+        </div>
+        <div class="image-placeholder">
+          <span class="placeholder-label">Photo (To be added)</span>
+        </div>
+        <div class="image-placeholder">
+          <span class="placeholder-label">Photo (To be added)</span>
+        </div>
+        <div class="image-placeholder">
+          <span class="placeholder-label">Photo (To be added)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-kicker">VISIT US</p>
+        <h2 class="section-heading">FIND YOUR WAY TO THE GAZEBO</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-block">
+            <h3>Location</h3>
+            <p>Malaybalay City, Bukidnon, Philippines</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>Operating Hours</h3>
+            <p>10:00 AM &ndash; 8:00 PM</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>Social Media</h3>
+            <ul class="social-links">
+              <li><a href="https://www.facebook.com/profile.php?id=100086115977171" target="_blank" rel="noopener" class="social-link">Facebook &mdash; The Gazebo by Le Cafe Malaybalay</a></li>
+            </ul>
+          </div>
+
+          <div class="contact-block">
+            <h3>Google Maps</h3>
+            <a href="https://maps.app.goo.gl/hRMcxeMeQdewcKbcA" target="_blank" rel="noopener" class="map-link">
+              <span class="map-link-icon" aria-hidden="true">&#128205;</span>
+              <span>Get Directions on Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <a href="https://maps.app.goo.gl/hRMcxeMeQdewcKbcA" target="_blank" rel="noopener" class="map-embed-wrap" aria-label="Open The Gazebo by Le Cafe location on Google Maps">
+            <iframe
+              class="map-embed"
+              src="https://www.google.com/maps?q=The+Gazebo+by+Le+Cafe,+Malaybalay+City,+Bukidnon&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+              title="The Gazebo by Le Cafe location map">
+            </iframe>
+            <span class="map-embed-overlay">
+              <span class="map-embed-overlay-text">OPEN IN GOOGLE MAPS</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="The Gazebo by Le Cafe logo" class="footer-logo">
+        <p class="footer-description">
+          A welcoming restaurant in Malaybalay City, Bukidnon, where good food
+          meets beautiful moments.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/profile.php?id=100086115977171" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Visit Us</h4>
+        <ul>
+          <li>Malaybalay City, Bukidnon</li>
+          <li>10:00 AM &ndash; 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Gazebo by Le Cafe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
